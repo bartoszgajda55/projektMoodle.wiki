@@ -1,0 +1,1 @@
+Projekt platformy e-learningowej pisanej od zera w PHP i Bootstrapie.
